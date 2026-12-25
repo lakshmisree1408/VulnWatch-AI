@@ -1,0 +1,39 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+# Frontend
+node_modules/
+dist/
+*.tsbuildinfo
+# Local tooling
+.DS_Store
+*.log
+.coverage
+htmlcov/
+# Local embedding/vector artifacts
+backend/.data/
+backend/.models/
+# Local reports and temporary QA artifacts (may contain inventory data)
+output/
+tmp/
+reports/
+*.tmp
+*.local
+# PostgreSQL archives include account hashes and private operational data
+.backups/
+*.dump
+*.dump.json
+*.dump.partial
+*.backup
+# Workspace-only verification, tooling and release artifacts
+.work/
+.cache/
+releases/
