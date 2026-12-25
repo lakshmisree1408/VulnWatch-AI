@@ -1,0 +1,1427 @@
+{
+  "provenance": "Snapshot of 39 official NVD records already stored during Phase 2; no synthetic production records.",
+  "records": [
+    {
+      "cve_id": "CVE-2026-107124",
+      "description": "A flaw was found in the OIDC logout endpoint of the keycloak-services component, which handles user session termination in Red Hat Build of Keycloak. The issue occurs because the system sets a session cookie based on an unvalidated token hint before completing security checks. An attacker can use this flaw to fix a session ID in a victim's browser, allowing them to hijack the victim's subsequent login and gain full control over their account.",
+      "published_at": "2026-11-06T11:46:37.437000+05:30",
+      "last_modified_at": "2026-11-06T11:46:38.947000+05:30",
+      "cvss_score": 6.4,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-107124",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2547298",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-109081",
+      "description": "A flaw was found in Keycloak. The Dynamic Client Registration (DCR) endpoint does not properly validate authorization when processing the deprecated defaultRoles field. An authenticated attacker with client creation privileges or an Initial Access Token (IAT) can inject excessive roles into the realm's default roles configuration. This causes clients across the realm to generate bloated access tokens, resulting in performance and memory degradation that can lead to a Denial of Service (DoS).",
+      "published_at": "2026-11-06T11:46:39.290000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.410000+05:30",
+      "cvss_score": 6.8,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-109081",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-110525",
+      "description": "The MCB  WordPress plugin through 1.0.0 does not sanitise or escape request header values before storing them and later rendering them in the administrator statistics grid, allowing unauthenticated attackers to store malicious JavaScript that executes in an administrator's browser session when the statistics page is viewed.",
+      "published_at": "2026-11-06T11:46:39.460000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.460000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/4be75329-7348-4e4a-a541-6c53256d92eb/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-110532",
+      "description": "The Mail Mage WordPress plugin through 0.0.25 does not properly sanitise and escape a user-supplied value before using it in a SQL statement, allowing unauthenticated attackers to perform SQL injection attacks.",
+      "published_at": "2026-11-06T11:46:39.597000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.597000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/86a2c9d4-5567-41b9-9cb5-21acf815f992/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-110813",
+      "description": "The Advanced Custom Fields (ACF\u00ae) WordPress plugin before 6.8.11 does not properly sanitize a stored field definition that can be modified through its comment handling, allowing unauthenticated users to inject a payload that is emitted as an HTML attribute name and executed as JavaScript in the browser of any visitor or administrator who views a page rendering the affected field.",
+      "published_at": "2026-11-06T11:46:39.717000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.717000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/f7373dad-036e-47f4-b8a5-584341f66560/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-110955",
+      "description": "The Wurdey WordPress plugin through 1.0.0 does not verify a request signature before logging a user in, allowing unauthenticated attackers to authenticate as an administrator knowing only the administrator's username.",
+      "published_at": "2026-11-06T11:46:39.830000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.830000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/3a1a4bb4-01ce-4b4b-8493-4b1a857d2c03/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-113584",
+      "description": "The placester WordPress plugin through 1.4.3 does not perform any capability, nonce or ownership check on an AJAX action that updates account details, allowing unauthenticated attackers to overwrite any user's email address, including an administrator's, and take over the account through the standard password-reset flow.",
+      "published_at": "2026-11-06T11:46:39.943000+05:30",
+      "last_modified_at": "2026-11-06T11:46:39.943000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/f8261325-51d6-477e-af17-11b6de10c232/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-113615",
+      "description": "The GS JWT Authentication for WP REST API WordPress plugin through 1.0.0 does not sanitize or parameterize a request value before using it in SQL queries on several unauthenticated REST routes, allowing unauthenticated attackers to perform SQL injection and obtain an administrator session.",
+      "published_at": "2026-11-06T11:46:40.053000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.053000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/40e0b8d1-8e13-4c4c-a09a-9ec07c578662/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-114427",
+      "description": "The GutenKit  WordPress plugin before 2.5.5 does not properly sanitize custom CSS saved against a post before printing it inside an inline style block on the published page, allowing users with the Author role and above to break out of the style element and store JavaScript that executes in the browser of any visitor who views the post. Exploitation affects sites running WordPress below 7.0.",
+      "published_at": "2026-11-06T11:46:40.160000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.160000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/c5380cc6-55e5-4ccd-8b83-c611139800b1/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-115230",
+      "description": "The WHIZZ WordPress plugin through 1.1.8 does not validate the password-reset key before updating a user's password, relying only on a nonce that is exposed to unauthenticated visitors, allowing attackers to set an arbitrary password for any user, including administrators, and fully take over their accounts.",
+      "published_at": "2026-11-06T11:46:40.270000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.270000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/8d4eeaf3-966d-4606-8e7e-326272f0d360/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-115673",
+      "description": "The Anti-Spam, Spam FireWall by CleanTalk WordPress plugin before 6.91 does not escape a commenter-supplied value before outputting it on an administrative spam-review screen, allowing unauthenticated users to inject arbitrary web scripts that execute in the browser of an administrator who reviews flagged comments.",
+      "published_at": "2026-11-06T11:46:40.373000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.373000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/087d91ac-2158-4f9b-8fab-4d17b14a7053/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-116533",
+      "description": "The Static Snapshot WordPress plugin through 0.2.1 does not sanitise shell metacharacters in a user-supplied value before concatenating it into operating-system commands run by the server, allowing unauthenticated attackers to execute arbitrary commands on the host.",
+      "published_at": "2026-11-06T11:46:40.480000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.480000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/bdf02d4a-3775-410b-b86f-d9dc2408cf2f/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118045",
+      "description": "The Ever Accounting  WordPress plugin before 2.3.3 does not restrict the file path supplied to its CSV import routine to an allowed directory, allowing users with its custom Accounting Manager role (which does not have administrator privileges) to delete arbitrary files on the server, such as wp-config.php, which takes the entire site offline.",
+      "published_at": "2026-11-06T11:46:40.593000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.593000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/9386275d-21c6-4711-b6d2-da307a0679f6/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118167",
+      "description": "The MC4WP: Mailchimp for WordPress plugin before 4.15.0 does not validate that the Mailchimp audience a sign-up form or bundled integration subscribes a visitor to matches the audience configured by the site owner, allowing unauthenticated visitors to subscribe arbitrary email addresses to any other audience in the site's connected Mailchimp account.",
+      "published_at": "2026-11-06T11:46:40.710000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.710000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/11752539-1dc8-4adb-a680-ce7ecaaff4d1/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118186",
+      "description": "The PublishPress Revisions: Duplicate Posts, Submit, Approve and Schedule Content Changes WordPress plugin before 4.3.1 does not correctly restrict who may publish content, allowing users such as Contributors who can edit but not publish to make unreviewed posts and pages publicly live, bypassing the intended editorial approval workflow.",
+      "published_at": "2026-11-06T11:46:40.820000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.820000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/aa4c90ad-1477-47ef-aef8-c384a67d4b61/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118187",
+      "description": "The PublishPress Revisions: Duplicate Posts, Submit, Approve and Schedule Content Changes WordPress plugin before 4.3.1 does not verify that a user requesting to duplicate or revise a post has access to that specific post, only that they can edit posts of that type, allowing users with contributor-level access and above to duplicate another user's private, draft, pending or scheduled post into one they own and read its full content.",
+      "published_at": "2026-11-06T11:46:40.927000+05:30",
+      "last_modified_at": "2026-11-06T11:46:40.927000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/c448c858-c5f1-4430-b032-076726715916/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118188",
+      "description": "The PublishPress Revisions: Duplicate Posts, Submit, Approve and Schedule Content Changes WordPress plugin before 4.3.1 does not verify that a user is permitted to read a given post before returning its content through its revision-comparison feature, allowing any authenticated user, including a Subscriber, to read the title, content and excerpt of any other user's private, draft, pending, scheduled or trashed post.",
+      "published_at": "2026-11-06T11:46:41.033000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.033000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/4bdd6e0a-1991-4fdd-95a1-bca4f4445d8f/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118239",
+      "description": "The AutomatorWP  WordPress plugin before 6.0.7 does not check that the user completing its Zoom and AWeber integration connections is allowed to do so, allowing unauthenticated attackers to replace the stored integration credentials with their own and divert the data the site sends to those services into an account they control. Exploitation requires the integration to already be connected and knowledge of the site's OAuth client identifier.",
+      "published_at": "2026-11-06T11:46:41.140000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.140000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/563d93c0-de76-42b3-be54-cc46bbd46e02/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-118639",
+      "description": "The Surfer  WordPress plugin before 1.8.1.759 discloses a sensitive API credential to low-privileged users through the post editor page and relies on that same credential as the sole authorization for its privileged REST API, allowing users with contributor-level access and above to read the credential and escalate to publishing arbitrary posts and other privileged actions.",
+      "published_at": "2026-11-06T11:46:41.250000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.250000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/0cc6b6cd-ff1a-4f04-a2f5-62684abeb314/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-119259",
+      "description": "The All-in-One Video Gallery  WordPress plugin before 5.1.0 does not check the type, status or ownership of the target post before writing its view count and duration meta, allowing unauthenticated visitors to create or change that meta on any post, including private and draft posts, and to inflate the view count without limit.",
+      "published_at": "2026-11-06T11:46:41.360000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.360000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/9595e671-3012-4809-a1c7-7f3690bf0455/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-120194",
+      "description": "A flaw was found in json-glib. The JSONPath slice evaluator used by json_path_query() can enter an infinite loop when given a slice expression with a negative step. An application that evaluates attacker-controlled JSONPath expressions can be forced into a hang, leading to a denial of service.",
+      "published_at": "2026-10-31T15:46:38.310000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.477000+05:30",
+      "cvss_score": 7.5,
+      "severity": "HIGH",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-120194",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2564418",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://gitlab.gnome.org/GNOME/json-glib/-/issues/96",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-120408",
+      "description": "The All-in-One Video Gallery  WordPress plugin before 5.1.0 does not escape a video's stored thumbnail URL before outputting it in the admin video list, and does not sanitise that value when it is written outside its own editor, allowing users with a role as low as Subscriber to perform Stored Cross-Site Scripting attacks against administrators.",
+      "published_at": "2026-11-06T11:46:41.790000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.790000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/ddbbaa38-e9cc-416f-8b3f-72d721f82dc3/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-121621",
+      "description": "A command injection vulnerability was found in Argo CD Image Updater, where a proxy URL configured on an SSH Git repository is passed unsanitized into a shell-interpreted SSH command. An attacker able to set a malicious proxy value can inject shell metacharacters to execute arbitrary commands and access credentials in the context of the Image Updater process.",
+      "published_at": "2026-11-04T02:47:37.857000+05:30",
+      "last_modified_at": "2026-11-06T11:46:41.903000+05:30",
+      "cvss_score": 8.8,
+      "severity": "HIGH",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-121621",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2565914",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://github.com/argoproj-labs/argocd-image-updater/pull/1905",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://redhat.atlassian.net/browse/GITOPS-11907",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-121837",
+      "description": "A flaw was found in the REST Data Panache component of Quarkus. When a security constraint is applied to an entity property using the @SecureField annotation on its getter method rather than the field itself, the generated REST resource fails to enforce this constraint for filtering and sorting operations. This allows an authenticated user to infer sensitive data values by observing which records match specific filter criteria or how they are ordered, even though the values are omitted from the final response.",
+      "published_at": "2026-11-06T11:46:42.067000+05:30",
+      "last_modified_at": "2026-11-06T11:46:42.200000+05:30",
+      "cvss_score": 4.3,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-121837",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2566744",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-123037",
+      "description": "A flaw was found in the ansible-core user module. When generate_ssh_key is enabled, User.ssh_key_gen() guards the key files against symlinks but checks the ~/.ssh directory only with os.path.exists(). An unprivileged user on a managed node who replaces their ~/.ssh with a symlink to an existing root-writable directory causes the privileged module to write the generated key pair through the symlink and then chown both files to that user. Because such files can be dropped into directories processed by schedulers (e.g. /etc/cron.daily) or dynamic MOTD (/etc/update-motd.d), the user can escalate to root on the managed node. This is an incomplete fix of CVE-2024-9902.",
+      "published_at": "2026-11-06T11:46:42.243000+05:30",
+      "last_modified_at": "2026-11-06T11:46:42.380000+05:30",
+      "cvss_score": 6.7,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-123037",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2567189",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-12967",
+      "description": "The WCFM Membership  WordPress plugin before 2.12.1 does not verify that payment was made before completing a paid membership, allowing any authenticated Subscriber/Customer to activate a paid vendor membership for free and gain the marketplace vendor role.",
+      "published_at": "2026-11-06T11:46:42.560000+05:30",
+      "last_modified_at": "2026-11-06T11:46:42.560000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/37e7aff5-19fd-480c-87f5-e1863a99d8b6/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-19688",
+      "description": "A flaw was found in the Admin REST API of Keycloak, an identity and access management solution. The Admin API fails to verify the intended audience of bearer tokens during authentication. This issue allows an attacker who operates a client within a realm to capture an administrator's access token and reuse it to perform unauthorized administrative actions, potentially leading to full realm compromise.",
+      "published_at": "2026-11-06T11:46:42.687000+05:30",
+      "last_modified_at": "2026-11-06T11:46:42.807000+05:30",
+      "cvss_score": 6.8,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-19688",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2514534",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-43961",
+      "description": "A flaw was found in Vim's netrw plugin. A crafted filename containing quote characters and expression fragments can break out of the quoted context during mark/unmark operations, allowing arbitrary Vimscript execution. This can be leveraged to run shell commands with the privileges of the user running Vim.",
+      "published_at": "2026-08-19T19:47:31.793000+05:30",
+      "last_modified_at": "2026-11-06T11:46:43.053000+05:30",
+      "cvss_score": 7.8,
+      "severity": "HIGH",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:57614",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-43961",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2460434",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://github.com/vim/vim/security/advisories/GHSA-66hr-7p6x-x5j3",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "http://www.openwall.com/lists/oss-security/2026/05/14/7",
+          "source": "af854a3a-2127-422b-91ae-364da2661108"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-58016",
+      "description": "A flaw was found in GLib. A state confusion issue exists in g_dbus_node_info_new_for_xml() in the gio/gdbusintrospection.c file when processing malformed D-Bus introspection XML, specifically with a `node` element nested within other elements like `method`, `signal`, `property` or `arg`. This issue can cause an unsigned integer overflow and lead to an out-of-bounds read, resulting in a denial of service.",
+      "published_at": "2026-06-30T18:49:17.840000+05:30",
+      "last_modified_at": "2026-11-06T11:46:43.250000+05:30",
+      "cvss_score": 9.1,
+      "severity": "CRITICAL",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [
+        {
+          "nodes": [
+            {
+              "negate": false,
+              "cpeMatch": [
+                {
+                  "criteria": "cpe:2.3:a:gnome:glib:*:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "B6F32091-869E-401F-9A5A-71230DD08FBA",
+                  "versionEndExcluding": "2.89.0"
+                }
+              ],
+              "operator": "OR"
+            }
+          ]
+        },
+        {
+          "nodes": [
+            {
+              "negate": false,
+              "cpeMatch": [
+                {
+                  "criteria": "cpe:2.3:a:redhat:cert-manager_operator:*:*:*:*:*:openshift:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "94B76457-F3A4-4263-9B1F-40C7D57CA5B8",
+                  "versionEndExcluding": "1.18.2",
+                  "versionStartIncluding": "1.18.0"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:cert-manager_operator:1.17.0:*:*:*:*:openshift:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "4F058C49-6E06-4567-BABA-34FE740FDA87"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:cert-manager_operator:1.20.0:*:*:*:*:openshift:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "5932C46D-2E2C-4B39-9B06-EE04B3DB69CE"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:codeready_linux_builder:8.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "93A089E2-D66E-455C-969A-3140D991BAF4"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:codeready_linux_builder:9.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "2ABBAA9E-CCBA-480B-ABB5-454448D91262"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:codeready_linux_builder:10.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "2FE78C64-BFA4-4AD9-BFD2-A98B61C37FAF"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:codeready_linux_builder_eus:9.6:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "74DAC028-F6A9-4A35-B9D9-8D396B5C4D3C"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:codeready_linux_builder_eus:10.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "B7565EB2-9DDD-407B-B6B5-F4AFCF3D0F0D"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:discovery:2.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "46C0E53D-07D5-48BF-8749-637DACF255A5"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:insights-proxy:1.5.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "8BA36710-F1CA-41A3-87C0-7BAFDD5FCFAF"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:openshift_ai:*:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "7A21106B-BD4A-4B5A-BD98-80F23DCC0165",
+                  "versionEndExcluding": "3.0.3",
+                  "versionStartIncluding": "3.0"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:openshift_ai:*:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "3F671D7A-2FDB-4BAB-8EF9-10BA66515DBD",
+                  "versionEndExcluding": "3.2.3",
+                  "versionStartIncluding": "3.2"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:openshift_ai:*:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "28484532-A298-46DD-9487-81E6C3AF0BAA",
+                  "versionEndExcluding": "3.4.3",
+                  "versionStartIncluding": "3.4"
+                },
+                {
+                  "criteria": "cpe:2.3:a:redhat:update_infrastructure:*:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "3FAF1DEF-A926-43D4-B94E-E7E02C813CD9",
+                  "versionEndExcluding": "5.2",
+                  "versionStartIncluding": "5.0"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux:6.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "2F6AB192-9D7D-4A9A-8995-E53A9DE9EAFC"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux:8.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "F4CFF558-3C47-480D-A2F0-BABF26042943"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux:9.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "7F6FB57C-2BC7-487C-96DD-132683AEB35D"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux:10.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "D65C2163-CFC2-4ABB-8F4E-CB09CEBD006C"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_aus:8.4:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "4D5F4FA7-E5C5-4C23-BDA8-36A36972E4F4"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_aus:8.6:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "5CA4F12A-5BC5-4D75-8F20-80D8BB2C5BF2"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_els:7.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "0460F769-D90A-4446-AC00-24F66BDBF526"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_eus:8.4:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "0E3F09B5-569F-4C58-9FCA-3C0953D107B5"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_eus:8.6:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "6C3741B8-851F-475D-B428-523F4F722350"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_eus:9.6:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "C4CF8D2F-DACA-49C2-A9F4-63496B0A9A80"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_eus:10.0:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "34990D09-125F-48CA-B85E-9D9F0EB4BC07"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_server_tus:8.8:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "F1CA946D-1665-4874-9D41-C7D963DD1F56"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_update_services_for_sap_solutions:8.8:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "01ED4F33-EBE7-4C04-8312-3DA580EFFB68"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_update_services_for_sap_solutions:9.2:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "1FD9BF0E-7ACF-4A83-B754-6E3979ED903F"
+                },
+                {
+                  "criteria": "cpe:2.3:o:redhat:enterprise_linux_update_services_for_sap_solutions:9.4:*:*:*:*:*:*:*",
+                  "vulnerable": true,
+                  "matchCriteriaId": "18B7F648-9A31-4EE5-A215-C860616A4AB7"
+                }
+              ],
+              "operator": "OR"
+            }
+          ]
+        }
+      ],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:42063",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:42089",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:42090",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:44481",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:46836",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:49512",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51175",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51176",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51177",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51181",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51182",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51183",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51184",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:51185",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:53371",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:58981",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72394",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72395",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72399",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72470",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72475",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72476",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72502",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:73909",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:73959",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:73960",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:73961",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:73962",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74458",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74459",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74460",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74461",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74462",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74463",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:74674",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82304",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82322",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82336",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82347",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82354",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82372",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82857",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82888",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-58016",
+          "tags": [
+            "Vendor Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2492257",
+          "tags": [
+            "Issue Tracking",
+            "Third Party Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://gitlab.gnome.org/GNOME/glib/-/issues/3932",
+          "tags": [
+            "Exploit",
+            "Issue Tracking",
+            "Third Party Advisory"
+          ],
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-74860",
+      "description": "A flaw was found in libxml2 with Python bindings enabled. A remote attacker could exploit this vulnerability by providing a specially crafted XML document containing a Document Type Definition (DTD) with enumerated attribute values. This triggers a double-free error in the SAX attributeDecl callback handler, where a string is freed twice. This flaw can lead to a denial of service (DoS) due to a reproducible crash in Python applications using the libxml2 SAX bindings.",
+      "published_at": "2026-09-08T17:46:58.083000+05:30",
+      "last_modified_at": "2026-11-06T11:46:43.783000+05:30",
+      "cvss_score": 8.5,
+      "severity": "HIGH",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:64463",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:71585",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:71586",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:71641",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72470",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72475",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:72476",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:79357",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:82939",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:89750",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:89759",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:90309",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91202",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91204",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91206",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91207",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91217",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91218",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91219",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91224",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91232",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91233",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91234",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91235",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91236",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91237",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91238",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91241",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91242",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91243",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91244",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91245",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91246",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91248",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:91249",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:92352",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:92589",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:93463",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:93473",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:93791",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:94459",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:94468",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:94474",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/errata/RHSA-2026:94476",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-74860",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2529697",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-86606",
+      "description": "The iubenda | All-in-one Compliance for GDPR / CCPA Cookie Consent + more WordPress plugin before 3.13.7 does not properly escape content it re-emits through its bundled HTML parser, allowing unauthenticated users to inject arbitrary web scripts in pages that will execute in the session of any visitor viewing them, including logged in administrators.",
+      "published_at": "2026-11-06T11:46:44.237000+05:30",
+      "last_modified_at": "2026-11-06T11:46:44.237000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/69414165-8cb3-4c42-baec-235b0d80f9c0/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-87784",
+      "description": "The Cool Media Filter WordPress plugin through 1.0.1 does not perform any capability or nonce check when updating the capabilities of a role, allowing any authenticated user, such as a subscriber, to grant their own role administrator capabilities and take over the site.",
+      "published_at": "2026-11-06T11:46:44.363000+05:30",
+      "last_modified_at": "2026-11-06T11:46:44.363000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/16788a03-d95b-4675-868a-dd56cc3365b6/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-92396",
+      "description": "The ShopEngine Gutenberg WooCommerce Builder Blocks Addon  WordPress plugin before 2.4.4 does not validate the user's capabilities or the ownership of the targeted post in one of its AJAX actions, and does not escape the stored value before outputting it in a JavaScript context, allowing users with a role as low as contributor to inject arbitrary scripts into any post that will run when a higher privileged user edits it.",
+      "published_at": "2026-11-06T11:46:44.640000+05:30",
+      "last_modified_at": "2026-11-06T11:46:44.640000+05:30",
+      "cvss_score": null,
+      "severity": null,
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://wpscan.com/vulnerability/f7db6391-4873-4de9-b300-456f3c9b7146/",
+          "source": "contact@wpscan.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-92856",
+      "description": "A flaw was found in the SAML brokering component of Keycloak, an identity and access management solution. The issue occurs when Keycloak acts as an intermediary between an upstream identity provider and downstream services. Keycloak fails to respect specific security instructions called ProxyRestrictions in the login messages it receives. This allows a user to log into downstream services even when the original identity provider explicitly forbade further sharing of the login session. As a result, users can bypass security boundaries intended to limit where their identity can be used.",
+      "published_at": "2026-11-06T11:46:44.747000+05:30",
+      "last_modified_at": "2026-11-06T11:46:44.867000+05:30",
+      "cvss_score": 4.9,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-92856",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2535815",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-96447",
+      "description": "A flaw was found in the TokenManager component of Keycloak, an open-source identity and access management solution. The issue occurs during the validation of stateless access tokens when the original user ID no longer exists. Keycloak incorrectly falls back to using the username to identify the user without verifying if the identity matches the original token subject. This could allow an attacker with an old token to gain access to a newly created service account if it shares the same client ID as a previously deleted one.",
+      "published_at": "2026-11-06T11:46:44.910000+05:30",
+      "last_modified_at": "2026-11-06T11:46:45.027000+05:30",
+      "cvss_score": 4.2,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-96447",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539288",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-96460",
+      "description": "A flaw was found in the token exchange mechanism of Keycloak. When using Standard Token Exchange V2, the system issues new tokens with a fresh lifetime based on the requester clients configuration instead of limiting it to the original tokens expiration. This issue allows an authenticated requester to indefinitely extend access for service accounts by repeatedly exchanging tokens, even if the original client has been disabled by an administrator.",
+      "published_at": "2026-11-06T11:46:45.070000+05:30",
+      "last_modified_at": "2026-11-06T11:46:45.187000+05:30",
+      "cvss_score": 5.4,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-96460",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539301",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-96547",
+      "description": "A flaw was found in the Dynamic Client Registration component of Keycloak, an open-source identity and access management solution. The issue occurs because the system does not properly restrict which claim names can be used when setting up new clients. An attacker with valid registration credentials could create a client that incorrectly maps standard user profile information to sensitive security roles, potentially allowing them to gain unauthorized privileges on external applications that trust Keycloak tokens.",
+      "published_at": "2026-11-06T11:46:45.220000+05:30",
+      "last_modified_at": "2026-11-06T11:46:45.337000+05:30",
+      "cvss_score": 6.5,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-96547",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2539387",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-97367",
+      "description": "A flaw was found in the Keycloak Account REST API where it incorrectly handles session identification. A malicious client owner can manipulate their own security tokens to point to a different user's active session. This allows the attacker to access and modify the victim's account information, potentially leading to a full account takeover by changing the recovery email and resetting the password.",
+      "published_at": "2026-11-06T11:46:45.377000+05:30",
+      "last_modified_at": "2026-11-06T11:46:45.497000+05:30",
+      "cvss_score": 6.4,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-97367",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2540080",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    },
+    {
+      "cve_id": "CVE-2026-97848",
+      "description": "A flaw was found in the token sanitization logic of Keycloak, an open source identity and access management solution. The issue occurs when a protocol mapper is configured to emit structured claims using the JSON type. The security check designed to remove unauthorized role mappings only looks for standard Java maps and fails to recognize Jackson based JSON objects. This allows an attacker to inject forged client roles into security tokens, which could lead to unauthorized access to protected resources.",
+      "published_at": "2026-11-06T11:46:45.540000+05:30",
+      "last_modified_at": "2026-11-06T11:46:45.653000+05:30",
+      "cvss_score": 6.5,
+      "severity": "MEDIUM",
+      "is_kev": false,
+      "kev_date_added": null,
+      "affected_software": [],
+      "source_references": [
+        {
+          "url": "https://access.redhat.com/security/cve/CVE-2026-97848",
+          "source": "secalert@redhat.com"
+        },
+        {
+          "url": "https://bugzilla.redhat.com/show_bug.cgi?id=2540960",
+          "source": "secalert@redhat.com"
+        }
+      ]
+    }
+  ]
+}

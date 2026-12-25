@@ -1,0 +1,10 @@
+{
+  "judgment_method": "Agent-authored binary relevance judgments from all 39 snapshot descriptions and cached KEV flags, assessed before retrieval scores. These are exploratory, not independently human-reviewed ground truth.",
+  "queries": [
+    {"id":"rce","query":"Remote code execution vulnerabilities","keyword":"arbitrary commands","relevant":["CVE-2026-116533","CVE-2026-121621"],"rule":"Explicit attacker-controlled server-side arbitrary command execution; excludes browser JavaScript and local Vimscript execution."},
+    {"id":"auth","query":"Authentication bypass vulnerabilities","keyword":"authenticate","relevant":["CVE-2026-107124","CVE-2026-110955","CVE-2026-115230","CVE-2026-19688","CVE-2026-96447","CVE-2026-97367"],"rule":"Direct missing/incorrect login, password reset, session identity or token authentication checks permitting impersonation; excludes SQL injection/XSS chains and authorization-only checks."},
+    {"id":"sqli","query":"SQL injection vulnerabilities","keyword":"SQL injection","relevant":["CVE-2026-110532","CVE-2026-113615"],"rule":"Description explicitly establishes attacker-controlled SQL query injection."},
+    {"id":"privilege","query":"Privilege escalation vulnerabilities","keyword":"privilege","relevant":["CVE-2026-118186","CVE-2026-118639","CVE-2026-123037","CVE-2026-12967","CVE-2026-19688","CVE-2026-87784","CVE-2026-96547","CVE-2026-97848"],"rule":"Lower-privileged authenticated user/client can acquire elevated roles, root execution, or explicitly forbidden privileged capabilities; includes publishing/vendor roles and forged client roles, excludes generic unauthenticated takeover and information disclosure."},
+    {"id":"kev","query":"Known exploited vulnerabilities","keyword":"known exploited","relevant":[],"rule":"Only the snapshot is_kev=true flag establishes relevance. All 39 snapshot flags are false; Recall@K is undefined for this query."}
+  ]
+}

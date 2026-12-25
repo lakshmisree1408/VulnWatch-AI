@@ -1,0 +1,8 @@
+{"provenance":"Clearly labeled synthetic unit/evaluation fixtures only. Never ingested into production databases.","cases":[
+ {"name":"Critical without KEV","severity":"CRITICAL","cvss_score":9.8,"is_kev":false,"products":true,"expected_priority":"P2"},
+ {"name":"High without products","severity":"HIGH","cvss_score":8.1,"is_kev":false,"products":false,"expected_priority":"P2"},
+ {"name":"KEV with missing CVSS","severity":null,"cvss_score":null,"is_kev":true,"products":false,"expected_priority":"P1"},
+ {"name":"Missing metadata","severity":null,"cvss_score":null,"is_kev":false,"products":false,"expected_priority":"NEEDS_REVIEW"},
+ {"name":"Medium no remediation","severity":"MEDIUM","cvss_score":5.0,"is_kev":false,"products":false,"expected_priority":"P3"},
+ {"name":"Explicit advisory fix","severity":"LOW","cvss_score":3.1,"is_kev":false,"products":true,"action":"Upgrade to version 1.2.3 per the vendor advisory.","expected_priority":"P4","expected_fixed":["1.2.3"]}
+]}
